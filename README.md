@@ -57,7 +57,7 @@ currently_building: Movie & TV Show Recommendation System
 **Movie & TV Show Recommendation System**
 Suggests movies and shows based on user preferences and genre similarity. Uses similarity-based matching built on vectors, dot products, and vector magnitudes — with NumPy and JSON for data handling.
 
-[`View Repository →`](https://github.com/Jatin-Mandwani/movie-recommendation-system)
+[`View Repository →`](https://github.com/Jatin-Mandwani/Recommendation-System)
 
 </td>
 </tr>
